@@ -1,0 +1,29 @@
+# Результаты запуска конвейера
+logs/
+export/
+stats.txt
+hive_tables.hql
+
+# Данные не хранятся в репозитории
+data/
+*.csv
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark / Hive
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Среда и редакторы
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
